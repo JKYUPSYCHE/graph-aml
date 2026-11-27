@@ -23,3 +23,6 @@ gnn/gf_model/runs/
 
 # Docs / examples
 docs/
+
+# README용 발표자료는 예외로 커밋
+!assets/*.pdf

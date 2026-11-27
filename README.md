@@ -9,7 +9,7 @@
 - **기간**: 2026.04.21 ~ 06.11
 - **인원**: 4인
 - **역할**: Team Lead
-- **발표자료**: [Canva](https://canva.link/7vjnjs0zf8gx1p6)
+- **발표자료**: [PDF](assets/GraphAML_donmove.pdf)
 - **실험 대시보드**: [Streamlit](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/)
   - 부트캠프의 Google Drive 지원 종료 후 백업 자료로 재구성한 데모입니다. 수치가 최종 결과와 다를 수 있으며 최종 수치는 [결과](#결과)와 발표자료를 기준으로 합니다.
 
